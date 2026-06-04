@@ -1,0 +1,6 @@
+{
+  "name": "Ali & Simbi",
+  "description": "An elegant, completely offline scriptwriting application with instant formatting tools, A4 responsive simulation, and local PDF backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
